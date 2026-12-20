@@ -28,8 +28,7 @@ jobs:
         run: gradle wrapper --gradle-version 8.9
 
       - name: Build APK
-        run:  chmod +x gradlew assembleDebug
-
+        run: chmod +x gradlew && ./gradlew assembleDebug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
